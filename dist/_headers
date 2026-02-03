@@ -1,3 +1,0 @@
-# Required headers for sql.js WebAssembly
-Cross-Origin-Opener-Policy: same-origin
-Cross-Origin-Embedder-Policy: require-corp
